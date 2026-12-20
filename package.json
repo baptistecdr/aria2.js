@@ -6,12 +6,12 @@
   "bugs": "https://github.com/baptistecdr/aria2.js/issues",
   "license": "ISC",
   "type": "module",
-  "types": "./dist/index.d.ts",
+  "types": "./dist/types/Aria2.d.ts",
   "exports": {
     ".": {
       "browser": "./dist/esm-browser/bundle.js",
       "import": "./dist/esm/index.js",
-      "types": "./dist/index.d.ts",
+      "types": "./dist/types/Aria2.d.ts",
       "default": "./dist/esm/index.js"
     },
     "./package.json": "./package.json"
@@ -44,8 +44,7 @@
     "@biomejs/biome": "2.6.11",
     "@typescript/typescript6": "6.0.2",
     "rimraf": "6.1.5",
-    "rollup": "4.71.1",
-    "rollup-plugin-dts": "6.5.1"
+    "rollup": "5.0.0"
   },
   "engines": {
     "node": ">= 22"
