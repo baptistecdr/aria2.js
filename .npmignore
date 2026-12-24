@@ -1,7 +1,6 @@
 .github/
 .idea/
 .vscode/
-dist/types
 src/
 test/
 
