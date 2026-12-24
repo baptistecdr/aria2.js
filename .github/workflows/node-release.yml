@@ -29,6 +29,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Check package
+        run: npm run test:package
+
       - name: Publish
         run: npm publish --provenance --access public
         env:

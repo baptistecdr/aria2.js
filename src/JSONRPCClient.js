@@ -84,6 +84,10 @@ class JSONRPCClient extends EventTarget {
     return message;
   }
 
+  /**
+   * Explicit return type so the declarations don't require the ES2024 lib (PromiseWithResolvers).
+   * @returns {{ promise: Promise<any>, resolve: (value?: any) => void, reject: (reason?: any) => void }}
+   */
   _createDeferred(id) {
     const deferred = Promise.withResolvers();
     this.deferreds[id] = deferred;

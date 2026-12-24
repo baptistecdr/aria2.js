@@ -9,9 +9,9 @@
   "types": "./dist/types/Aria2.d.ts",
   "exports": {
     ".": {
+      "types": "./dist/types/Aria2.d.ts",
       "browser": "./dist/esm-browser/bundle.js",
       "import": "./dist/esm/index.js",
-      "types": "./dist/types/Aria2.d.ts",
       "default": "./dist/esm/index.js"
     },
     "./package.json": "./package.json"
@@ -34,6 +34,7 @@
     "lint": "biome check",
     "lint:fix": "biome check --fix --unsafe",
     "test": "node --test test/*.js",
+    "test:package": "node test/package/check.js",
     "build": "npm run clean && tsc && rollup -c"
   },
   "repository": {
