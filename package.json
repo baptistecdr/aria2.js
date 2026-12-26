@@ -42,7 +42,7 @@
     "url": "git+https://github.com/baptistecdr/aria2.js.git"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@typescript/typescript6": "6.0.2",
     "rimraf": "6.1.6",
     "rollup": "5.2.0"
